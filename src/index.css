@@ -788,6 +788,49 @@ body {
 .page-btn:not(:disabled):hover { border-color: var(--accent); background: #6c63ff18; }
 .page-btn.active { background: var(--accent); border-color: var(--accent); color: white; }
 
+/* go-to-page input under the page buttons */
+.pagination-wrap { display: flex; flex-direction: column; align-items: center; }
+.page-jump {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  font-size: 0.82rem;
+}
+.page-indicator { color: var(--text); font-weight: 600; margin-right: 8px; }
+.page-jump-label { color: var(--muted); }
+.page-jump-input {
+  width: 72px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.82rem;
+  text-align: center;
+  outline: none;
+}
+.page-jump-input:focus { border-color: var(--accent); }
+.page-jump-input.has-error { border-color: var(--danger); }
+.page-jump-btn {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  color: white;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.page-jump-btn:hover { background: var(--accent2); border-color: var(--accent2); }
+.page-jump-error { color: var(--danger); font-size: 0.78rem; margin-top: 8px; }
+
 /* ── loader / spinner ─────────────────────────────────────────────────────── */
 .spinner-wrap {
   display: flex;
